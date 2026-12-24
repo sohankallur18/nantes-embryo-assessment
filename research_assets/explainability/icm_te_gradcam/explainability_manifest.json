@@ -1,0 +1,72 @@
+[
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/explainability_summary.csv",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/explainability_summary.csv",
+    "size_bytes": 2342
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/explainability_summary.json",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/explainability_summary.json",
+    "size_bytes": 5603
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AAL839-6/original_frames/frame_032_original.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AAL839-6/original_frames/frame_032_original.png",
+    "size_bytes": 101210
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AAL839-6/icm_gradcam/frame_032_icm_gradcam.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AAL839-6/icm_gradcam/frame_032_icm_gradcam.png",
+    "size_bytes": 129075
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AAL839-6/te_gradcam/frame_032_te_gradcam.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AAL839-6/te_gradcam/frame_032_te_gradcam.png",
+    "size_bytes": 124246
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AAL839-6/combined_figures/frame_032_gradcam_comparison.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AAL839-6/combined_figures/frame_032_gradcam_comparison.png",
+    "size_bytes": 344130
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AL884-2/original_frames/frame_032_original.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AL884-2/original_frames/frame_032_original.png",
+    "size_bytes": 99866
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AL884-2/icm_gradcam/frame_032_icm_gradcam.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AL884-2/icm_gradcam/frame_032_icm_gradcam.png",
+    "size_bytes": 127136
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AL884-2/te_gradcam/frame_032_te_gradcam.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AL884-2/te_gradcam/frame_032_te_gradcam.png",
+    "size_bytes": 123648
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AL884-2/combined_figures/frame_032_gradcam_comparison.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AL884-2/combined_figures/frame_032_gradcam_comparison.png",
+    "size_bytes": 335015
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AM365-7/original_frames/frame_032_original.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AM365-7/original_frames/frame_032_original.png",
+    "size_bytes": 82817
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AM365-7/icm_gradcam/frame_032_icm_gradcam.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AM365-7/icm_gradcam/frame_032_icm_gradcam.png",
+    "size_bytes": 134133
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AM365-7/te_gradcam/frame_032_te_gradcam.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AM365-7/te_gradcam/frame_032_te_gradcam.png",
+    "size_bytes": 127563
+  },
+  {
+    "local_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AM365-7/combined_figures/frame_032_gradcam_comparison.png",
+    "drive_path": "/content/drive/MyDrive/SDP dataset/project_outputs/explainability/icm_te_gradcam/AM365-7/combined_figures/frame_032_gradcam_comparison.png",
+    "size_bytes": 370985
+  }
+]

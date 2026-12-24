@@ -1,0 +1,21 @@
+{
+  "backbone_name": "hf-hub:timm/vit_small_patch16_dinov3.lvd1689m",
+  "backbone_architecture": "DINOv3 ViT-S/16",
+  "backbone_output_dim": 384,
+  "projection_dim": 256,
+  "input_channels": 3,
+  "image_size": 256,
+  "num_frames": 64,
+  "freeze_backbone": true,
+  "unfreeze_last_blocks": 0,
+  "encoder_batch_size": 16,
+  "global_pool": "avg",
+  "projection_dropout": 0.1,
+  "pretrained": true,
+  "pretrained_repository": "timm/vit_small_patch16_dinov3.lvd1689m",
+  "huggingface_token_detected": true,
+  "parameter_count": 21686016,
+  "trainable_parameter_count": 99072,
+  "frozen_parameter_count": 21586944,
+  "initial_checkpoint_selection": "val_grading_macro_f1"
+}

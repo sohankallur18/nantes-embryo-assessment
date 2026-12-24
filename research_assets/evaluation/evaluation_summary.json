@@ -1,0 +1,97 @@
+{
+  "dataset": "Nantes Human Embryo Time-Lapse Dataset",
+  "focal_plane": "F0",
+  "test_embryos_evaluated": 106,
+  "test_batches": 53,
+  "valid_temporal_positions": 6784,
+  "overall_test_loss": 2.1490953741131333,
+  "test_loss_components": {
+    "icm": 1.1295142743567175,
+    "te": 0.48460784149837904,
+    "event_frame": 0.5059441030025482,
+    "event_presence": 0.6220607240245027
+  },
+  "model": {
+    "spatial_encoder": "hf-hub:timm/vit_small_patch16_dinov3.lvd1689m",
+    "spatial_architecture": "DINOv3 ViT-S/16",
+    "spatial_feature_dim": 384,
+    "projection_feature_dim": 256,
+    "image_size": 256,
+    "num_frames": 64,
+    "input_channels": 3
+  },
+  "checkpoint_selection": {
+    "checkpoint_epoch": 21,
+    "monitor": "val_grading_macro_f1",
+    "mode": "max",
+    "checkpoint": "/content/nantes_workspace/checkpoints/dinov3_vits16/best_nantes_model.pth",
+    "checkpoint_metric": 0.43377943770100635
+  },
+  "classification_metrics": {
+    "icm_accuracy": 0.5,
+    "icm_macro_f1": 0.30952380952380953,
+    "te_accuracy": 0.6551724137931034,
+    "te_macro_f1": 0.46065428824049515
+  },
+  "valid_label_counts": {
+    "icm": 22,
+    "te": 29
+  },
+  "missing_label_counts": {
+    "icm": 84,
+    "te": 77
+  },
+  "confusion_matrices": {
+    "icm_raw_counts": [
+      [
+        9,
+        7,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "te_raw_counts": [
+      [
+        9,
+        5,
+        1
+      ],
+      [
+        2,
+        10,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "class_order": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "checkpoint": "/content/nantes_workspace/checkpoints/dinov3_vits16/best_nantes_model.pth",
+  "evaluation_seconds": 84.40730953216553,
+  "artifacts": {
+    "metrics_csv": "/content/nantes_workspace/outputs/dinov3_vits16/evaluation/overall_test_metrics.csv",
+    "summary_json": "/content/nantes_workspace/outputs/dinov3_vits16/evaluation/evaluation_summary.json",
+    "icm_confusion_matrix_png": "/content/nantes_workspace/outputs/dinov3_vits16/evaluation/icm_confusion_matrix.png",
+    "te_confusion_matrix_png": "/content/nantes_workspace/outputs/dinov3_vits16/evaluation/te_confusion_matrix.png",
+    "icm_confusion_matrix_counts_csv": "/content/nantes_workspace/outputs/dinov3_vits16/evaluation/icm_confusion_matrix_counts.csv",
+    "te_confusion_matrix_counts_csv": "/content/nantes_workspace/outputs/dinov3_vits16/evaluation/te_confusion_matrix_counts.csv",
+    "per_embryo_predictions_csv": "/content/nantes_workspace/outputs/dinov3_vits16/evaluation/test_embryo_predictions.csv"
+  },
+  "event_performance_metrics_computed": false
+}

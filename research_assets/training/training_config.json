@@ -1,0 +1,155 @@
+{
+  "project_name": "Nantes_TimeLapse_Embryo_Assessment",
+  "project_version": "V1",
+  "dataset": "Nantes Human Embryo Time-Lapse Dataset",
+  "focal_plane": "F0",
+  "model": {
+    "model_type": "NantesSpatialTemporalModel",
+    "spatial_encoder": "hf-hub:timm/vit_small_patch16_dinov3.lvd1689m",
+    "spatial_architecture": "DINOv3 ViT-S/16",
+    "spatial_feature_dim": 384,
+    "feature_dim": 256,
+    "temporal_layers": 4,
+    "temporal_heads": 8,
+    "temporal_feedforward_dim": 512,
+    "temporal_dropout": 0.1,
+    "num_frames": 64,
+    "image_size": 256,
+    "input_channels": 3,
+    "fusion": "feature-wise gated fusion"
+  },
+  "loss": {
+    "icm_weight": 1.0,
+    "te_weight": 1.0,
+    "morphokinetic_weight": 1.0,
+    "frame_event_fraction": 0.75,
+    "event_presence_fraction": 0.25,
+    "ignore_index": -100,
+    "icm_class_weights": [
+      0.1917443424463272,
+      0.4434087872505188,
+      2.36484694480896
+    ],
+    "te_class_weights": [
+      0.3154875636100769,
+      0.4130019247531891,
+      2.271510601043701
+    ],
+    "event_frame_pos_weights": [
+      33.151843817787416,
+      5.970998450298871,
+      41.72455902306648,
+      8.775846010555728,
+      50.0,
+      8.818521983161833,
+      40.54089709762533,
+      34.986285714285714,
+      29.074498567335244,
+      8.19626168224299,
+      5.248858900575511,
+      18.56991920447483,
+      18.916508538899432,
+      31.73180873180873,
+      16.89090909090909,
+      50.0
+    ],
+    "event_presence_pos_weights": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.4236453201970443,
+      1.0,
+      1.0163934426229508,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.111587982832618,
+      1.0,
+      50.0
+    ]
+  },
+  "optimization": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "head_learning_rate": 0.0001,
+    "backbone_learning_rate": 1e-05,
+    "spatial_projection_learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler": "warmup_cosine",
+    "warmup_epochs": 2,
+    "minimum_learning_rate": 1e-06,
+    "gradient_accumulation_steps": 4,
+    "gradient_clip_norm": 1.0,
+    "mixed_precision": true
+  },
+  "checkpoint": {
+    "monitor": "val_grading_macro_f1",
+    "mode": "max",
+    "minimum_delta": 0.0
+  },
+  "early_stopping": {
+    "patience": 5,
+    "monitor": "val_grading_macro_f1",
+    "mode": "max"
+  },
+  "metric_reporting": {
+    "grading_tasks": [
+      "icm",
+      "te"
+    ],
+    "classification_metrics": [
+      "icm_accuracy",
+      "icm_macro_f1",
+      "te_accuracy",
+      "te_macro_f1"
+    ],
+    "display_format": "percentage",
+    "display_multiplier": 100.0,
+    "display_decimals": 1,
+    "event_metrics_reported": false,
+    "per_epoch_metric_history_keys": [
+      "train_icm_accuracy",
+      "train_icm_macro_f1",
+      "train_te_accuracy",
+      "train_te_macro_f1",
+      "val_icm_accuracy",
+      "val_icm_macro_f1",
+      "val_te_accuracy",
+      "val_te_macro_f1"
+    ]
+  },
+  "labels": {
+    "icm": {
+      "A": 0,
+      "B": 1,
+      "C": 2
+    },
+    "te": {
+      "A": 0,
+      "B": 1,
+      "C": 2
+    },
+    "developmental_events": {
+      "tPB2": 0,
+      "tPNa": 1,
+      "tPNf": 2,
+      "t2": 3,
+      "t3": 4,
+      "t4": 5,
+      "t5": 6,
+      "t6": 7,
+      "t7": 8,
+      "t8": 9,
+      "t9+": 10,
+      "tM": 11,
+      "tSB": 12,
+      "tB": 13,
+      "tEB": 14,
+      "tHB": 15
+    }
+  }
+}

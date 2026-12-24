@@ -1,0 +1,55 @@
+{
+  "project": "Time-lapse video-based embryo grading via complementary spatial-temporal pattern mining",
+  "package_directory": "research_artifacts",
+  "created_unix_time": 1794741873.2059107,
+  "artifact_file_count_before_inventory": 31,
+  "artifact_group_counts": {
+    "training": 4,
+    "training_configuration": 1,
+    "spatial_encoder_configuration": 1,
+    "training_graphs": 2,
+    "test_evaluation": 7,
+    "explainability_gradcam": 15,
+    "best_training_checkpoint": 1
+  },
+  "requested_artifacts": {
+    "training_history": true,
+    "training_graph_filenames": [
+      "training_loss_curves.png",
+      "validation_grading_performance.png"
+    ],
+    "test_metrics": [
+      "overall_test_loss",
+      "icm_accuracy",
+      "icm_macro_f1",
+      "te_accuracy",
+      "te_macro_f1"
+    ],
+    "test_confusion_matrices": [
+      "ICM",
+      "TE"
+    ],
+    "per_embryo_grading_predictions": true,
+    "explainability": "DINOv3 ICM/TE Grad-CAM only",
+    "full_best_training_checkpoint": true
+  },
+  "excluded_reports_and_plots": [
+    "ROC-AUC and precision-recall reports/curves",
+    "calibration metrics and plots",
+    "bootstrap confidence intervals",
+    "developmental-event performance reports",
+    "event confusion matrices and heatmaps",
+    "temporal occlusion reports and plots",
+    "spatial occlusion reports and plots"
+  ],
+  "missing_optional_sources": [],
+  "inventory_csv": "artifact_inventory.csv",
+  "notes": [
+    "Training artifacts are copied from Cell 14 outputs.",
+    "Evaluation artifacts are from the held-out test split in Cell 15.",
+    "Explainability artifacts are DINOv3 ICM/TE Grad-CAM outputs from Cell 16.",
+    "Undefined metrics remain unavailable in their source outputs.",
+    "Grad-CAM maps explain model evidence and are not accuracy measurements.",
+    "The inference-only model checkpoint contains the trained DINOv3 backbone weights."
+  ]
+}

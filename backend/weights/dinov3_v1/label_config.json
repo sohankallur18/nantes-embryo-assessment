@@ -1,0 +1,67 @@
+{
+  "icm": {
+    "indices": {
+      "0": "A",
+      "1": "B",
+      "2": "C"
+    },
+    "classes": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "te": {
+    "indices": {
+      "0": "A",
+      "1": "B",
+      "2": "C"
+    },
+    "classes": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "developmental_events": {
+    "index_to_event": {
+      "0": "tPB2",
+      "1": "tPNa",
+      "2": "tPNf",
+      "3": "t2",
+      "4": "t3",
+      "5": "t4",
+      "6": "t5",
+      "7": "t6",
+      "8": "t7",
+      "9": "t8",
+      "10": "t9+",
+      "11": "tM",
+      "12": "tSB",
+      "13": "tB",
+      "14": "tEB",
+      "15": "tHB"
+    },
+    "events": [
+      "tPB2",
+      "tPNa",
+      "tPNf",
+      "t2",
+      "t3",
+      "t4",
+      "t5",
+      "t6",
+      "t7",
+      "t8",
+      "t9+",
+      "tM",
+      "tSB",
+      "tB",
+      "tEB",
+      "tHB"
+    ]
+  },
+  "missing_class_target": -100,
+  "missing_icm_te_labels_ignored": true,
+  "developmental_events_are_multi_label": true
+}

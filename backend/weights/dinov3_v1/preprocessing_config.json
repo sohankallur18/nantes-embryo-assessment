@@ -1,0 +1,59 @@
+{
+  "input_format": [
+    ".zip",
+    ".jpg",
+    ".jpeg",
+    ".png"
+  ],
+  "zip_input_required": true,
+  "image_sequence_input_required": true,
+  "video_input_required": false,
+  "single_frame_prediction_mode": false,
+  "expected_zip_contents": "A directory or flat ZIP containing chronologically named embryo-frame images. Elapsed-time metadata should be supplied when available.",
+  "resize": {
+    "height": 256,
+    "width": 256,
+    "interpolation": "bicubic"
+  },
+  "grayscale_handling": "convert grayscale embryo frames to three-channel RGB",
+  "color_space": "RGB",
+  "normalization": {
+    "name": "ImageNet",
+    "mean": [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    "std": [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ]
+  },
+  "temporal_sampling": {
+    "number_of_frames": 64,
+    "sampling_strategy": "uniform_in_actual_elapsed_time",
+    "time_domain": "raw elapsed time plus normalized elapsed time in [0,1]",
+    "number_of_temporal_positions": 64,
+    "padding_strategy": "repeat_final_valid_frame",
+    "padding_positions_ignored_by_temporal_mask": true,
+    "temporal_mask_required": true,
+    "image_size": [
+      256,
+      256
+    ],
+    "input_color_channels": 3,
+    "source_grayscale_to_rgb": true,
+    "source_image_order": "chronological frame order",
+    "raw_dataset_images_modified": false
+  },
+  "deployment_rule": "Apply exactly the same preprocessing used during model training.",
+  "model_input_shape": [
+    64,
+    3,
+    256,
+    256
+  ],
+  "huggingface_token_environment_variable": "HF_TOKEN",
+  "huggingface_token_value_saved": false
+}

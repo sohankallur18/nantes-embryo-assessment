@@ -1,0 +1,136 @@
+{
+  "configuration": {
+    "method": "Grad-CAM",
+    "dataset": "Nantes Human Embryo Time-Lapse Dataset",
+    "focal_plane": "F0",
+    "model": {
+      "spatial_encoder": "hf-hub:timm/vit_small_patch16_dinov3.lvd1689m",
+      "architecture": "DINOv3 ViT-S/16",
+      "native_feature_dimension": 384,
+      "projected_feature_dimension": 256,
+      "image_size": 256,
+      "num_frames": 64
+    },
+    "number_of_embryos_requested": 3,
+    "number_of_embryos_explained": 3,
+    "selected_frame_policy": "middle valid frame in each selected sequence",
+    "target_tasks": [
+      "ICM",
+      "TE"
+    ],
+    "class_names": {
+      "ICM": [
+        "A",
+        "B",
+        "C"
+      ],
+      "TE": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "target_layer": "spatial_encoder.backbone.patch_embed.proj",
+    "target_type": "DINOv3 patch embedding",
+    "patch_size": [
+      16,
+      16
+    ],
+    "patch_grid": [
+      16,
+      16
+    ],
+    "patch_grid_source": "runtime IMAGE_SIZE divided by patch_size",
+    "overlay_alpha": 0.42,
+    "cam_colormap": "jet",
+    "normalization_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalization_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "chunked_activation_handling": true,
+    "sequence_level_attribution": true,
+    "padded_frame_maps_zeroed": true,
+    "model_weights_updated": false,
+    "optimizer_updates_performed": 0,
+    "temporal_occlusion_generated": false,
+    "spatial_occlusion_generated": false,
+    "event_performance_reports_generated": false,
+    "event_timeline_plots_generated": false,
+    "runtime_seconds": 13.901498794555664,
+    "artifacts": {
+      "summary_csv": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/explainability_summary.csv",
+      "summary_json": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/explainability_summary.json"
+    }
+  },
+  "embryos": [
+    {
+      "embryo_id": "AAL839-6",
+      "representative_frame_index": 32,
+      "raw_time": 57.5,
+      "normalized_time": 0.5080789923667908,
+      "time_source": "raw_times",
+      "valid_frame_count": 64,
+      "predicted_icm_class": "B",
+      "icm_confidence": 0.8103023171424866,
+      "icm_confidence_percent": "81.030%",
+      "predicted_te_class": "B",
+      "te_confidence": 0.8424965143203735,
+      "te_confidence_percent": "84.250%",
+      "target_layer": "spatial_encoder.backbone.patch_embed.proj",
+      "patch_grid": "(16, 16)",
+      "activation_chunks": 4,
+      "original_frame_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AAL839-6/original_frames/frame_032_original.png",
+      "icm_gradcam_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AAL839-6/icm_gradcam/frame_032_icm_gradcam.png",
+      "te_gradcam_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AAL839-6/te_gradcam/frame_032_te_gradcam.png",
+      "combined_figure_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AAL839-6/combined_figures/frame_032_gradcam_comparison.png"
+    },
+    {
+      "embryo_id": "AL884-2",
+      "representative_frame_index": 32,
+      "raw_time": 57.5,
+      "normalized_time": 0.5080500841140747,
+      "time_source": "raw_times",
+      "valid_frame_count": 64,
+      "predicted_icm_class": "B",
+      "icm_confidence": 0.9670653343200684,
+      "icm_confidence_percent": "96.707%",
+      "predicted_te_class": "B",
+      "te_confidence": 0.8198620676994324,
+      "te_confidence_percent": "81.986%",
+      "target_layer": "spatial_encoder.backbone.patch_embed.proj",
+      "patch_grid": "(16, 16)",
+      "activation_chunks": 4,
+      "original_frame_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AL884-2/original_frames/frame_032_original.png",
+      "icm_gradcam_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AL884-2/icm_gradcam/frame_032_icm_gradcam.png",
+      "te_gradcam_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AL884-2/te_gradcam/frame_032_te_gradcam.png",
+      "combined_figure_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AL884-2/combined_figures/frame_032_gradcam_comparison.png"
+    },
+    {
+      "embryo_id": "AM365-7",
+      "representative_frame_index": 32,
+      "raw_time": 84.4000015258789,
+      "normalized_time": 0.5073977112770081,
+      "time_source": "raw_times",
+      "valid_frame_count": 64,
+      "predicted_icm_class": "B",
+      "icm_confidence": 0.7395908236503601,
+      "icm_confidence_percent": "73.959%",
+      "predicted_te_class": "B",
+      "te_confidence": 0.7893366813659668,
+      "te_confidence_percent": "78.934%",
+      "target_layer": "spatial_encoder.backbone.patch_embed.proj",
+      "patch_grid": "(16, 16)",
+      "activation_chunks": 4,
+      "original_frame_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AM365-7/original_frames/frame_032_original.png",
+      "icm_gradcam_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AM365-7/icm_gradcam/frame_032_icm_gradcam.png",
+      "te_gradcam_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AM365-7/te_gradcam/frame_032_te_gradcam.png",
+      "combined_figure_path": "/content/nantes_workspace/outputs/dinov3_vits16/explainability/icm_te_gradcam/AM365-7/combined_figures/frame_032_gradcam_comparison.png"
+    }
+  ]
+}

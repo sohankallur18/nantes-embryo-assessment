@@ -1,0 +1,103 @@
+{
+  "project": "Time-lapse video-based embryo grading via complementary spatial-temporal pattern mining",
+  "project_name": "Nantes_TimeLapse_Embryo_Assessment",
+  "project_version": "V1",
+  "model_run_name": "dinov3_vits16",
+  "model_name": "Nantes DINOv3 Spatial-Temporal Multi-Task Embryo Assessment Model",
+  "version": "V1",
+  "input_type": "zip_of_continuous_embryo_images",
+  "pipeline": [
+    "ZIP archive containing chronologically ordered embryo images",
+    "Time-aware temporal frame sampling",
+    "RGB image preprocessing and 256x256 resizing",
+    "DINOv3 ViT-S/16 patch-based spatial feature extraction",
+    "384-dimensional native DINOv3 representation",
+    "256-dimensional spatial feature projection",
+    "Elapsed-time-aware temporal Transformer",
+    "Feature-wise gated spatial-temporal fusion",
+    "ICM A/B/C classification",
+    "TE A/B/C classification",
+    "Frame-level developmental-event prediction",
+    "Embryo-level developmental-event presence prediction",
+    "DINOv3 patch-embedding Grad-CAM for ICM and TE"
+  ],
+  "spatial_encoder": {
+    "architecture": "DINOv3 ViT-S/16",
+    "timm_model_name": "hf-hub:timm/vit_small_patch16_dinov3.lvd1689m",
+    "huggingface_model_id": "timm/vit_small_patch16_dinov3.lvd1689m",
+    "pretrained_initialization": "DINOv3 pretrained weights from Hugging Face Hub",
+    "pretrained_weights_embedded_in_export": true,
+    "backbone_feature_dimension": 384,
+    "projection_dimension": 256,
+    "input_channels": 3,
+    "input_resolution": [
+      256,
+      256
+    ],
+    "patch_size": 16,
+    "frame_chunk_size": 16,
+    "backbone_frozen_during_training": true,
+    "backbone_frozen_at_export": true,
+    "unfreeze_last_n_blocks_configured": 0,
+    "backbone_total_parameters": 21586944,
+    "backbone_trainable_parameters": 0,
+    "projection_parameters": 99072,
+    "projection_dropout": 0.1
+  },
+  "temporal_encoder": {
+    "architecture": "Transformer Encoder",
+    "embedding_dimension": 256,
+    "layers": 4,
+    "attention_heads": 8,
+    "feed_forward_dimension": 512,
+    "dropout": 0.1,
+    "uses_elapsed_time_embedding": true,
+    "uses_learned_position_embedding": true,
+    "uses_cls_token": true,
+    "temporal_masking": true
+  },
+  "fusion": {
+    "type": "feature_wise_gated_spatial_temporal_fusion",
+    "spatial_dimension": 256,
+    "temporal_dimension": 256,
+    "fused_dimension": 256,
+    "gate_activation": "sigmoid",
+    "residual_refinement": true,
+    "temporal_masking": true
+  },
+  "prediction_heads": {
+    "icm": {
+      "task": "3-class classification",
+      "classes": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "te": {
+      "task": "3-class classification",
+      "classes": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "frame_developmental_events": {
+      "task": "16-label multi-label prediction"
+    },
+    "embryo_event_presence": {
+      "task": "16-label multi-label prediction"
+    }
+  },
+  "output_scope": {
+    "icm_assessment": true,
+    "te_assessment": true,
+    "developmental_event_assessment": true,
+    "complete_gardner_grade": false,
+    "artificial_expansion_grade_mapping": false,
+    "pregnancy_prediction": false,
+    "implantation_prediction": false,
+    "embryo_transfer_recommendation": false,
+    "genetic_or_omics_input": false
+  }
+}

@@ -1,0 +1,4 @@
+true_class,predicted_A,predicted_B,predicted_C
+true_A,9,5,1
+true_B,2,10,1
+true_C,0,1,0

@@ -1,0 +1,266 @@
+{
+  "verified": true,
+  "number_of_files_verified": 43,
+  "local_directory": "/content/nantes_workspace/outputs/dinov3_vits16/final_model",
+  "drive_directory": "/content/drive/MyDrive/SDP dataset/project_outputs/final_model",
+  "files": [
+    {
+      "relative_path": "architecture_config.json",
+      "size_bytes": 3298,
+      "sha256": "c80b163c3e180559f48eba09d67ab48514f4a1fce0b6eb69025626f81f53e34c",
+      "verified": true
+    },
+    {
+      "relative_path": "checksums_sha256.json",
+      "size_bytes": 198,
+      "sha256": "885716c7b7e4b5be085050107fae5df424b15084ec4a74744f853e2e9f1759cf",
+      "verified": true
+    },
+    {
+      "relative_path": "deployment_manifest.json",
+      "size_bytes": 2973,
+      "sha256": "9907206f63c5615b01ec087b1d3739f040b719420697b8ed2777ad9c60df7315",
+      "verified": true
+    },
+    {
+      "relative_path": "export_summary.json",
+      "size_bytes": 4523,
+      "sha256": "55c6414a496ea8f93cc5d061ed49559b4e2bcf44cb67dc448cc9025dd02d2aee",
+      "verified": true
+    },
+    {
+      "relative_path": "label_config.json",
+      "size_bytes": 980,
+      "sha256": "d3c8fe7a0cb7c47536cc39daf343031fc72f13d333ec7b3a966403767114127c",
+      "verified": true
+    },
+    {
+      "relative_path": "nantes_final_model.pt",
+      "size_bytes": 98069995,
+      "sha256": "a9d30d508a0e0e9c474bd0a6ff2e25a5cc031ae78e2741839644014625f883b3",
+      "verified": true
+    },
+    {
+      "relative_path": "nantes_final_model_state.pt",
+      "size_bytes": 98060475,
+      "sha256": "bee1d20eb06fa0f502c58164694ba4c580fd80aa7b181bd0a6688f8054ff1dee",
+      "verified": true
+    },
+    {
+      "relative_path": "preprocessing_config.json",
+      "size_bytes": 1661,
+      "sha256": "33ceb5c8e68e61a03db8e3ffc8dfed01d89bfceaafe625a6150c4effe6ec6fa4",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/artifact_inventory.csv",
+      "size_bytes": 3965,
+      "sha256": "5081ffe94716eaaf1653b00741d2bf7b71cdc9189176e8bae3eb99802983fa95",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/artifact_manifest.json",
+      "size_bytes": 1899,
+      "sha256": "daca36ede1e4331e8bc39caf97e0831518faf325ec699f87d57743648f676ab1",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/checkpoints/best_training_checkpoint.pth",
+      "size_bytes": 121359787,
+      "sha256": "64bbf1400707ca025c8c54107ad1b02823b1065ef8dab22dd7746e2cfbe2924e",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/evaluation/evaluation_summary.json",
+      "size_bytes": 2704,
+      "sha256": "dcca95a76db91e3c10d7a232cfa44dc708895e4dfb9ef4017cc060c14f2d44b7",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/evaluation/icm_confusion_matrix.png",
+      "size_bytes": 49574,
+      "sha256": "1b40783da31b68059942bd9eb732caddd1e9468202275cb73e8aeceb7a1c38c6",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/evaluation/icm_confusion_matrix_counts.csv",
+      "size_bytes": 86,
+      "sha256": "18ae98b49e55cadbaf308a12b59d3e92474b40aa00351640d26d8f28586de65b",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/evaluation/overall_test_metrics.csv",
+      "size_bytes": 172,
+      "sha256": "605f4d902a8b07a313e25460411f109c8b6568313b87fbf63f0e5c78ff541aef",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/evaluation/te_confusion_matrix.png",
+      "size_bytes": 47414,
+      "sha256": "9e506a785a4540f5bdcb925192562f7010c04d8bd55276f669577049690e2d3e",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/evaluation/te_confusion_matrix_counts.csv",
+      "size_bytes": 87,
+      "sha256": "3a3731d6c90fdbc246cd69e9b18b891dfcdbb43edadf085c918ab35db1486678",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/evaluation/test_embryo_predictions.csv",
+      "size_bytes": 7399,
+      "sha256": "399b8baf0b4587af5929f1b55439c49809a780638c82a23304288ee68642e5d7",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AAL839-6/combined_figures/frame_032_gradcam_comparison.png",
+      "size_bytes": 344130,
+      "sha256": "b143b70543966e7980698f17bb15bda40e7529001a9883b27e0e773c2d751de0",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AAL839-6/icm_gradcam/frame_032_icm_gradcam.png",
+      "size_bytes": 129075,
+      "sha256": "d3de1e0247b12c99e545abb5fd0f5752817556928d7ff47628867127cbfcac37",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AAL839-6/original_frames/frame_032_original.png",
+      "size_bytes": 101210,
+      "sha256": "43ad7488f09f6dd4f700f89b2cd16d2cec6bf7b80032b7c82449abbe5610f2e9",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AAL839-6/te_gradcam/frame_032_te_gradcam.png",
+      "size_bytes": 124246,
+      "sha256": "66fb6a67e1cd68e96f1658eb9acf898b4513ef376a704b82a8e6afd66fa13ba0",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AL884-2/combined_figures/frame_032_gradcam_comparison.png",
+      "size_bytes": 335015,
+      "sha256": "c58a71a290adabec5cc350810e72466f9acd8e3c9e5c273794b79b3f07ea95a1",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AL884-2/icm_gradcam/frame_032_icm_gradcam.png",
+      "size_bytes": 127136,
+      "sha256": "39da707374bf22c64ab6522f77cc8fe9c11c82a49f74722e1148adf2f0200e04",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AL884-2/original_frames/frame_032_original.png",
+      "size_bytes": 99866,
+      "sha256": "aef77dc2b46892e8899e23a3e4fc65d8e5919ef5016997d963f4ce5990e3c9ed",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AL884-2/te_gradcam/frame_032_te_gradcam.png",
+      "size_bytes": 123648,
+      "sha256": "37521fb80d0857a3d2239793aafe8ca770e122f6d206e3a9f9565d71a83dee33",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AM365-7/combined_figures/frame_032_gradcam_comparison.png",
+      "size_bytes": 370985,
+      "sha256": "6845b7a999b5d33313945138cd7b77bc47a3bd3c3c6773978bf07c3ea4012bac",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AM365-7/icm_gradcam/frame_032_icm_gradcam.png",
+      "size_bytes": 134133,
+      "sha256": "73f3f1b58ce1d536948ed449e2a439f53100c7283ca07b6401f27a4d026fb557",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AM365-7/original_frames/frame_032_original.png",
+      "size_bytes": 82817,
+      "sha256": "134eaeec3e287bff11283549dacd0b35ffe6fdce8c7894bd38c2fe1477c8dce1",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/AM365-7/te_gradcam/frame_032_te_gradcam.png",
+      "size_bytes": 127563,
+      "sha256": "fe4ebdc9dcdf870f5ff4e90cd9e3bfbf42169151bd2cd38374bfdfe434f53618",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/explainability_manifest.json",
+      "size_bytes": 4574,
+      "sha256": "c907a9e563c27a69b8ade5de0af69f315d2e302b0ee03fd384307f0bb9c61911",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/explainability_summary.csv",
+      "size_bytes": 2342,
+      "sha256": "0a26be9fae9c1d6c4ffca197f9ae123925507df6f4a607a4cd11132591c9ab40",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/explainability/icm_te_gradcam/explainability_summary.json",
+      "size_bytes": 5603,
+      "sha256": "c402605341c5cd2543219e443d7154f0cb815ec59549ea2540160c839f55916f",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/training/epoch_performance_metrics.json",
+      "size_bytes": 13759,
+      "sha256": "cca6e3c968cf50f77fd54cf53219556bc19da56f9cf8b979f4482de5639e38c4",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/training/spatial_encoder_config.json",
+      "size_bytes": 666,
+      "sha256": "bb7cba27fbe2a789463a4ab498e8310f6922974c4833bf53296038bca670fae0",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/training/training_config.json",
+      "size_bytes": 3375,
+      "sha256": "13c789af098ff519a3a52d8d18f0481da5f9fcad2efe3f5e14effe2d4f6133ff",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/training/training_history.csv",
+      "size_bytes": 13190,
+      "sha256": "a665d69e1df7a671b9aec56780a75f11e94a34edf4020cb22063e93a2b0f907f",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/training/training_history.json",
+      "size_bytes": 17347,
+      "sha256": "5af63982ca5ddfcd455f265979a9993ec945509bc2b84366f2df5495a62ff0fc",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/training/training_plots/training_loss_curves.png",
+      "size_bytes": 98270,
+      "sha256": "ad9f17149d8bea8900c073addbf500546bbc266ed17fee3472e36436cca33c20",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/training/training_plots/validation_grading_performance.png",
+      "size_bytes": 187347,
+      "sha256": "f09d6795d401c8f52a8d5ba96dc5a2d44ead188cbe1c6d6ca13e246542525386",
+      "verified": true
+    },
+    {
+      "relative_path": "research_artifacts/training/training_state.json",
+      "size_bytes": 709,
+      "sha256": "d47fd9daa67f1b82a4fca3c3fc935f8d17b1d3d93ec0d65efe77bd64d8b734a1",
+      "verified": true
+    },
+    {
+      "relative_path": "sampling_config.json",
+      "size_bytes": 533,
+      "sha256": "4d99ef67d43ba47e18ecfbadb881b77d99518cc4f55cfe37d1a9381be7ef9e6b",
+      "verified": true
+    },
+    {
+      "relative_path": "training_metadata.json",
+      "size_bytes": 5190,
+      "sha256": "e61a25946417ebba2686b3dd590e1ff2881332b7f3e7deb1c0ffd5c85c46e947",
+      "verified": true
+    }
+  ]
+}
